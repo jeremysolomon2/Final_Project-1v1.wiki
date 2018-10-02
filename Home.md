@@ -5,7 +5,7 @@ Welcome to the Final_Project-1v1 wiki!
 * 4 user types: Player, Referee, admin, Viewer, media
 
 * Steps
-  * someone initiates a game and invites the other users (2 players, referee)
+  * someone initiates a game and invites the other users (2 players, referee).  Stretch goal: external game: drop pin on map and have external players join.
   * Referee has his own view where he can add points to either player (maybe have +1, +2, buttons).  
   * Winner: 15 points win by 2
 
@@ -23,10 +23,11 @@ Welcome to the Final_Project-1v1 wiki!
   
 * Models
   * Users - id, email address, password, player_tag, wins, losses, score_keeping, points, zip_code, profile_picture, birthday
-  * Games - id, player 1, player 2, referee, winner, game_DateTime, completed 
+  * Games - id, player 1, player 2, referee, winner, game_DateTime, completed, location (court_id or general location)
   * Media - id, path, type (is this necessary, or just use extension type?), likes, upload_datetime
 
 * Future
+  * 1st - add media (pics and videos)
   * Figure out way of tagging individual players, not just the media itself.
   * Comments on media
   * Comments on profiles (and ability to flag_inappropriate those comments.  Profile owner may be able to remove items as well).
@@ -37,3 +38,7 @@ Welcome to the Final_Project-1v1 wiki!
   * GPS for location to find local games, etc.
   * Admin - review inappropriate content (flagged media)
   * age verification (through facebook).  Needs to be over 13 years old. https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act
+  * oath2 via facebook
+  * map to see local court
+  * wait list on court
+  * Be court king of a court once you hit 100 wins, etc.
