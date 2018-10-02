@@ -36,3 +36,4 @@ Welcome to the Final_Project-1v1 wiki!
   * player attributes with ability to grow
   * GPS for location to find local games, etc.
   * Admin - review inappropriate content (flagged media)
+  * age verification (through facebook).  Needs to be over 13 years old. https://en.wikipedia.org/wiki/Children%27s_Online_Privacy_Protection_Act
