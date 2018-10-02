@@ -7,7 +7,7 @@ Welcome to the Final_Project-1v1 wiki!
 * Steps
   * someone initiates a game and invites the other users (2 players, score keeper, referee)
   * Score Keeper has his own view where he can add points to either player (maybe have +1, +2, +3 buttons).  
-  * Referee takes video and pictures, for now outside the app then uploads.  He calls fouls, etc but this is not tracked in the game yet. 
+  * Referee takes video and pictures, for now outside the app then uploads.  He calls fouls, etc but this is not tracked in the game yet. (Do we really need both?  Maybe combine ScoreKeeper/Referee).
 
 * Points
   * each participant receives points per game.  Everyone gets 1 point per game, except the winner, who gets 2.  If a video gains popularity, each participant in that game gets extra points.  Maybe 1 extra point per 25 likes.  
